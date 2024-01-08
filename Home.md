@@ -1,1 +1,1 @@
-<img width="1512" alt="Home-screen2" src="https://github.com/gaalvesj/rock-paper-scissors/assets/23504396/589738f0-a6fb-435e-9c50-f8e9635caeaa">
+<img width="903" alt="home" src="https://github.com/gaalvesj/rock-paper-scissors/assets/23504396/ff6d8eb6-684d-459d-b4dc-5ea6fd3b3600">
